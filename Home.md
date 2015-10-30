@@ -15,7 +15,7 @@ Para generar el archivo de formato FASTA de RNAfold  se utilizaron dos comandos 
 
 * sed para editar la cadena y poner el >
 
-	sed -e 's/^\(.*\)/>\1/' RegRegIDsecuenceReducido > RegRegIDsecuenceReducido.fa
+	sed -E 's/^\(.*\)/>\1/' RegRegIDsecuenceReducido > RegRegIDsecuenceReducido.fa
 	
 	generar este: >tpr-Tpau_3748	gaccgtgcga
 
@@ -26,7 +26,7 @@ Para generar el archivo de formato FASTA de RNAfold  se utilizaron dos comandos 
 	
 	y finalmente este:
 	
-	>tpr-Tpau_3748
+	\>tpr-Tpau_3748
 	gaccgtgcga
 
 
