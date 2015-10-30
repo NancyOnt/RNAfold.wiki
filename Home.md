@@ -4,9 +4,9 @@ Welcome to the RNAfold wiki!
 
 **INPUT**
 
-Para obtener la información de Gen_ID y secuencia RegReg se pidió la info a [[TablaInfoRiboswitches]] con sort y cut -f -d$\t :
+Para obtener la información de Gen_ID y secuencia RegReg se pidió la info a TablaInfoRiboswitches con sort y cut -f -d$\t :
 
-	sort -k8n TablaInfoRiboswitches | cut -f2 -f10 -d$'\t' > [[RegRegIDsecuence]]
+	sort -k8n TablaInfoRiboswitches | cut -f2 -f10 -d$'\t' > RegRegIDsecuence
 
 
 Para generar el archivo de formato FASTA de RNAfold  se utilizaron dos comandos de sistema (sed -e y tr).
@@ -23,6 +23,8 @@ Para generar el archivo de formato FASTA de RNAfold  se utilizaron dos comandos 
 * tr para transformar el tabulador por un enter
 
 	tr "\t"  "\n" < RegRegIDsecuenceReducido.fa > RegRegIDsecuence.fa
+
+hay que tener cuidado en el momento de dar un archivo de entrada, de dar otro nombre al de salida
 	
 	y finalmente este:
 	
@@ -32,6 +34,6 @@ Para generar el archivo de formato FASTA de RNAfold  se utilizaron dos comandos 
 
 **COMANDO RNAfold**
 
-Comando de análisis de las estructuras secundarías de RegReg
+Comando de análisis de las estructuras secundarias de RegReg
 
 **RNAfold < RegRegIDsecuence.fa > MFE_RegRegIDsecuence.fa**
