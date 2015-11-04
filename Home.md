@@ -26,10 +26,11 @@ Para generar el archivo de formato FASTA de RNAfold  se utilizaron dos comandos 
 
 hay que tener cuidado en el momento de dar un archivo de entrada, de dar otro nombre al de salida
 	
-	y finalmente este:
+y finalmente este:
 	
-	´>´tpr-Tpau_3748
-	gaccgtgcga
+´>´tpr-Tpau_3748
+
+gaccgtgcga
 
 
 **COMANDO RNAfold**
