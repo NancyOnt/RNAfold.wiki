@@ -28,7 +28,8 @@ hay que tener cuidado en el momento de dar un archivo de entrada, de dar otro no
 	
 y finalmente este:
 
-´>´tpr-Tpau_3748
+`>`tpr-Tpau_3748
+
 gaccgtgcga
 
 
